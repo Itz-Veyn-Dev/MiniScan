@@ -1,0 +1,6 @@
+{
+  "appId": "ir.hesam.miniscan",
+  "appName": "MiniScan",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
