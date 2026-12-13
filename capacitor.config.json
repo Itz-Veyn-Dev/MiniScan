@@ -1,6 +1,6 @@
 {
-  "appId": "ir.hesam.miniscan",
+  "appId": "com.miniscan.app",
   "appName": "MiniScan",
   "webDir": "dist",
-  "bundledWebRuntime": false
+  "server": { "androidScheme": "https" }
 }

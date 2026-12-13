@@ -1,1 +1,18 @@
-<!doctype html><html lang="fa" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#10131b"><link rel="manifest" href="./manifest.webmanifest"><title>MiniScan</title></head><body><div id="app"><header><div class="brand">▤ <span><b>MiniScan</b><small>اسکنر ساده و سریع</small></span></div><button id="clearAll">↺</button></header><main><section class="hero"><small class="badge">کاملاً آفلاین · سبک و سریع</small><h1>اسنادت رو<br><em>دیجیتالی کن.</em></h1><p>عکس بگیر، مرتب کن و همه صفحات رو به PDF تبدیل کن.</p><label class="scan" for="cameraInput">＋ <span><b>اسکن با دوربین</b><small>گرفتن عکس از برگه</small></span> ←</label><label class="gallery" for="fileInput">انتخاب تصویر از گالری</label><input id="cameraInput" type="file" accept="image/*" capture="environment" hidden><input id="fileInput" type="file" accept="image/*" multiple hidden></section><section><div class="heading"><div><b>صفحات اسکن‌شده</b><small id="pageCount">هنوز صفحه‌ای اضافه نشده</small></div><span id="counter">0</span></div><div id="emptyState" class="empty">▧<b>اینجا هنوز خلوته!</b><small>اولین برگه‌ات رو اسکن کن.</small></div><div id="pages"></div></section></main><footer><button id="makePdf" disabled>⇩ ساخت و دریافت PDF</button><small>اسناد روی دستگاه خودت می‌مونن</small></footer><div id="toast"></div></div><script type="module" src="./src/main.js"></script></body></html>
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#19bcaa">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%2319bcaa'/%3E%3Cpath d='M150 100h150l62 62v250a20 20 0 0 1-20 20H150a20 20 0 0 1-20-20V120a20 20 0 0 1 20-20z' fill='white'/%3E%3Cpath d='M180 250h150M180 300h150M180 350h100' stroke='%2319bcaa' stroke-width='22' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%2319bcaa'/%3E%3Cpath d='M150 100h150l62 62v250a20 20 0 0 1-20 20H150a20 20 0 0 1-20-20V120a20 20 0 0 1 20-20z' fill='white'/%3E%3Cpath d='M180 250h150M180 300h150M180 350h100' stroke='%2319bcaa' stroke-width='22' stroke-linecap='round'/%3E%3C/svg%3E">
+  <title>MiniScan</title>
+</head>
+<body>
+  <div id="app"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

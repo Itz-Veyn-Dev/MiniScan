@@ -1,10 +1,14 @@
 {
   "name": "MiniScan",
   "short_name": "MiniScan",
-  "lang": "fa",
-  "dir": "rtl",
-  "start_url": "./",
+  "description": "Tiny document scanner",
+  "start_url": ".",
+  "scope": ".",
   "display": "standalone",
-  "background_color": "#10131b",
-  "theme_color": "#10131b"
+  "orientation": "portrait",
+  "background_color": "#f4f6f8",
+  "theme_color": "#19bcaa",
+  "icons": [
+    { "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%2319bcaa'/%3E%3Cpath d='M150 100h150l62 62v250a20 20 0 0 1-20 20H150a20 20 0 0 1-20-20V120a20 20 0 0 1 20-20z' fill='white'/%3E%3Cpath d='M180 250h150M180 300h150M180 350h100' stroke='%2319bcaa' stroke-width='22' stroke-linecap='round'/%3E%3C/svg%3E", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
 }
